@@ -3,6 +3,7 @@ class Task {
   final String title;
   final bool completed;
 
+  
   Task({
     required this.id,
     required this.title,
